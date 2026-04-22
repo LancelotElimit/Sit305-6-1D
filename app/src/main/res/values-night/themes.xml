@@ -1,0 +1,6 @@
+<resources>
+    <style name="Base.Theme.MyApplication3" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">@android:color/holo_blue_light</item>
+    </style>
+    <style name="Theme.MyApplication3" parent="Base.Theme.MyApplication3" />
+</resources>
